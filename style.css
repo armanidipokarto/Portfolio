@@ -278,7 +278,7 @@ section {
 }
 .estudos li:last-child { border-bottom: none; }
 
-/* Galeria de imagens (estudos e filmes) */
+/* Galeria de imagens (estudos) */
 .galeria {
   display: flex;
   flex-wrap: wrap;

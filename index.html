@@ -1,0 +1,160 @@
+<!-- 
+// ===========================================================
+// Autor: [Armani Gabriel Gomes Dipokarto]
+// Ano: 2026
+// Direitos: Copyright © 2026 [Armani Gabriel Gomes Dipokarto]. Todos os direitos reservados.
+// Proibida a reprodução ou uso sem autorização.
+// ===========================================================
+-->
+
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="description" content="Quem é Armani?">
+    <meta name="author" content="Armani Dipokarto">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/devicon.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Saira:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Armani Dipokarto</title>
+
+</head>
+
+<body>
+    <main>
+
+        <!-- Introdução -->
+        <section class="intro">
+            <h1 class="nome">Olá! Meu nome é Armani Dipokarto</h1>
+            <h2 class="do">Faço tudo que você imaginar com um computador.</h2>
+            <p class="info">
+                Estou no 2º semestre de Ciência da Computação na
+                <abbr title="Universidade da Amazônia">UNAMA</abbr>.
+                Atualmente estou adquirindo experiência em Web Coding e C# e pretendo
+                transformar o meu hobby em fonte de renda.
+            </p>
+        </section>
+
+        <!-- Projetos -->
+        <section class="projetos">
+            <h2 class="Title3">Projetos</h2>
+
+            <article class="projeto">
+                <h3>Site Portfólio</h3>
+                 <p> Meu site pessoal, feito do zero para me apresentar e receber
+            contatos. Tem tema claro e escuro automático e formulário de
+            contato que envia sem recarregar a página.</p>
+            <ul class="linguagens">
+
+                <li><i class="devicon-html5-plain colored"></i>HTML5</li>
+                <li><i class="devicon-css3-plain colored"></i>CSS</li>
+                <li><i class="devicon-javascript-plain colored"></i>JS</li>
+            </ul>
+                <p class="projeto-links">
+                    <a href="https://github.com/armanidipokarto/Portfolio/tree/main/Web%20Coding%20-%20Prova" target="_blank" rel="noopener noreferrer">Ver código</a></p>
+            </article>
+        </section>
+
+        <!-- Tecnologias -->
+        <section class="linguagens">
+            <h2 class="do2">Linguagens com as quais eu estudo</h2>
+
+            <ul class="linguagens">
+                <li><i class="devicon-csharp-plain colored"></i>CSharp</li>
+                <li><i class="devicon-html5-plain colored"></i>HTML5</li>
+                <li><i class="devicon-css3-plain colored"></i>CSS</li>
+                <li><i class="devicon-javascript-plain colored"></i>JS</li>
+            </ul>
+        </section>
+
+        <!-- Links sociais -->
+        <section class="links">
+            <h2 class="midia">Link Social</h2>
+
+            <ul class="social">
+                <li><a href="https://www.instagram.com/dipoarmani/">
+                    <i class="fa fa-instagram icone-insta" ></i> Instagram</a>
+                </li>
+            </ul>
+        </section>
+
+        <!-- Livros -->
+        <section class="estudos">
+            <h2>Materiais de Estudos</h2>
+
+            <div class="galeria">
+        <figure>
+            <img src="imagens/html5-css3-livro.jpg" alt="Livro HTML5 e CSS3" loading="lazy">
+            <figcaption>HTML5 e CSS3: Domine a Web do futuro</figcaption>
+        </figure>
+
+        <figure>
+            <img src="imagens/algoritmos.jpg" alt="Algoritmos: Teorias e Práticas" loading="lazy">
+            <figcaption>Algoritmos: Teoria e Prática</figcaption>
+        </figure>
+    </div>
+
+            <!-- Trilogia favorita -->
+        <section class="filmes">
+            <h2>Minha Trilogia Favorita</h2>
+
+            <div class="galeria">
+                <figure>
+                    <img src="imagens/star-wars-I.jpg" alt="Pôster de Star Wars I" loading="lazy">
+                    <figcaption>Ameaça Fantasma</figcaption>
+                </figure>
+
+                <figure>
+                    <img src="imagens/star-wars-II.jpg" alt="Pôster de Star Wars II" loading="lazy">
+                    <figcaption>Ataque dos Clones</figcaption>
+                    </figure>
+
+                    <figure>
+                    <img src="imagens/star-wars-III.jpg" alt="Pôster de Star Wars III" loading="lazy">
+                    <figcaption>Vingança dos Sith</figcaption>
+                </figure>
+
+            </div>
+
+        </section>
+
+</section>
+
+        <!-- Contato -->
+        <section class="contato" id="contato">
+            <h2>Entre em contato</h2>
+            <p>Precisa do meu trabalho? Mande uma mensagem e eu respondo por email.</p>
+
+            <form class="form" action="https://formspree.io/f/xrpkzvrz" method="POST">
+                <input type="hidden" name="_subject" value="Nova mensagem pelo portfólio">
+
+                <label for="nome">Seu nome</label>
+                <input type="text" id="nome" name="nome" autocomplete="name" required>
+
+                <label for="email">Seu email</label>
+                <input type="email" id="email" name="email" autocomplete="email" required>
+
+                <label for="mensagem">Mensagem</label>
+                <textarea id="mensagem" name="mensagem" rows="6" required></textarea>
+
+                <button type="submit">Enviar mensagem</button>
+                <p class="status" role="status"></p>
+            </form>
+        </section>
+
+        
+
+    </main>
+
+    <footer>
+        <p>&copy; <span id="ano"></span> Armani Dipokarto. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
